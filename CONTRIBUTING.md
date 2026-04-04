@@ -1,22 +1,42 @@
-# Contributing to Vulai ✈️
+# Contributing to Vulai
 
-First off, thank you for considering contributing to Vulai. This framework was built to kill the noise on LinkedIn, and the only way we make it better is by refining the prompts together.
+Mambo ni vulai — it's happening live, and you're invited.
 
-## How Can I Contribute?
+Vulai is an open-source prompt framework. Contributions don't require code — if you've run the prompt and it worked (or didn't), that's already valuable signal.
 
-### 1. Submit a Before/After Example
-Did you use the Vulai prompt to fix your profile? We want to feature it. 
-* Fork the repo.
-* Add your anonymized "Before" and "After" text to the `examples/` folder.
-* Submit a Pull Request (PR).
+## Ways to Contribute
 
-### 2. Improve the Core Prompts
-LLMs change, and prompt engineering is an evolving art. If you find a better way to structure the prompts to stop Claude or ChatGPT from hallucinating buzzwords, submit a PR to update the main `linkedin_revamp_workflow.md` file.
+### 1. Add a Before/After Example
+The most useful contribution. Run the Vulai prompt on your own profile, document the before and after, and submit it as a new file in the `examples/` folder.
 
-### 3. Create an Industry-Specific Prompt
-Currently, we have the Main Edition and the Student Edition. If you want to build a "Data Scientist Edition" or a "Sales Executive Edition," create a new `.md` file in the main directory and submit a PR!
+Format: `examples/your-role-your-country.md`
+Example: `examples/data-analyst-nigeria.md`
 
-## Pull Request Process
-1. Ensure your prompt modifications are tested on at least two different LLMs (e.g., ChatGPT and Gemini) before submitting.
-2. Keep the "Honest Pilot" philosophy intact: no corporate fluff, focus on hard skills, and force a logical timeline.
-3. Update the README.md with details of changes to the prompt architecture if applicable.
+### 2. Improve the Prompt
+Found a phase that produces weak output? Open an issue describing:
+- Which phase failed
+- What LLM you used (ChatGPT, Claude, Gemini)
+- What the output looked like vs. what you expected
+
+### 3. Add a Role-Specific Variant
+The core prompt is generalist. If you've adapted it for a specific role (e.g., fresh graduate, designer, sales), submit it as a new file in `prompts/`.
+
+Format: `prompts/variant-name.md`
+Example: `prompts/fresh-graduate-edition.md`
+
+### 4. Fix the README
+Typos, unclear phrasing, broken links — PRs welcome, no issue needed.
+
+## Ground Rules
+
+- No fluff in contributions either. Keep it honest and specific.
+- If submitting an example, anonymize any personal data you're not comfortable sharing publicly.
+- One PR per contribution type — don't bundle a prompt fix with an example.
+
+## First Time on GitHub?
+
+No problem. You can contribute by opening an **Issue** and pasting your before/after directly into the text box. We'll format and add it for you.
+
+---
+
+Built by [@kwisdomk](https://github.com/kwisdomk). PRs reviewed within 72 hours.
