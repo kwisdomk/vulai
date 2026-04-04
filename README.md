@@ -1,4 +1,4 @@
-# 😒 Vulai: The "no-BS" LinkedIn Framework, For Y'all Normies.
+# 😒 Vulai: The "no-BS" LinkedIn Framework, For Y'all Normies ^_^
 ![GitHub License](https://img.shields.io/github/license/kwisdomk/vulai?color=green)
 ![GitHub stars](https://img.shields.io/github/stars/kwisdomk/vulai?style=social)
 ![GitHub last commit](https://img.shields.io/github/last-commit/kwisdomk/vulai)
