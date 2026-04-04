@@ -1,4 +1,8 @@
-# 😒 Vulai: The "no-BS" LinkedIn Framework, For Y'all Normies. ^_^
+# 😒 Vulai: The "no-BS" LinkedIn Framework, For Y'all Normies.
+![GitHub License](https://img.shields.io/github/license/kwisdomk/vulai?color=green)
+![GitHub stars](https://img.shields.io/github/stars/kwisdomk/vulai?style=social)
+![GitHub last commit](https://img.shields.io/github/last-commit/kwisdomk/vulai)
+![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
 
 Mambo ni vulai ("It's happening live"). A no-BS, open-source AI prompt framework designed to kill corporate buzzwords and live-revamp your LinkedIn into a high-signal, data-driven profile.
 
@@ -20,15 +24,21 @@ What does a profile look like after running the Vulai framework? Here is a live 
 <img width="577" height="434" alt="About" src="https://github.com/user-attachments/assets/e26623e0-5e98-40f2-970b-32c2173062b8" />
 <img width="822" height="591" alt="Top Skills" src="https://github.com/user-attachments/assets/d40e186b-1860-4a8a-8070-914f41c504a8" />
 
+---
+
 ### 2. The Highlight Reel (Featured & Activity)
 *Showcasing actual builds, hackathons, and high-level engagements instead of entry-level tutorial completions.*
 
 <img width="598" height="458" alt="Featured Hackathon" src="https://github.com/user-attachments/assets/d847d808-e8ff-4ea6-8a13-333625b36d0d" />
 
+---
+
 ### 3. The Flight Path (Experience)
 *A logical progression highlighting specific enterprise tools (QRadar, ROKS, Maximo) instead of vague duties.*
 
 <img width="515" height="550" alt="Experience" src="https://github.com/user-attachments/assets/275ed57c-73da-4e70-a0f7-1bfe00083aa8" />
+
+---
 
 ### 4. Consolidation (Education & Certifications)
 *Rolling up foundational modules and spotlighting heavy-hitting, verified industry certifications with attached Credential IDs.*
@@ -86,6 +96,20 @@ Ask the user what is in their "Featured" section.
 
 Closing Rule for AI: Always ensure the user feels like a high-level specialist, not a desperate job seeker. Confidence is in the data. Start Phase 1 now.
 ```
+---
+## 🎓 Variants
+
+The core prompt is generalist. Role-specific editions live in the [`prompts/`](./prompts) folder.
+
+| Edition | Best For |
+|---|---|
+| [Core — Honest Pilot](./prompts/core-honest-pilot.md) | Any professional, 2+ years experience |
+| [Fresh Graduate Edition](./prompts/fresh-graduate-edition.md) | Students, bootcamp grads, under 2 years exp |
+
+Want to add a variant for your industry? See [CONTRIBUTING.md](./CONTRIBUTING.md).
+
+---
+
 
 ## ⚠️ Honest Limitations
 
@@ -99,6 +123,7 @@ Closing Rule for AI: Always ensure the user feels like a high-level specialist, 
 - **LLM variance is real.** Claude, GPT-4o, and Gemini produce different outputs 
   from the same prompt. If one underperforms, try another.
 
+---
 
 
 ## 📬 Contact & Support
@@ -117,3 +142,4 @@ collaborate on a role-specific variant?
 > If Vulai helped you land an interview or revamp your profile, 
 > open an issue titled **"It worked"** and tell me what changed. 
 > That's the only metric I care about.
+---
