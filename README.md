@@ -102,7 +102,7 @@ Closing Rule for AI: Always ensure the user feels like a high-level specialist, 
 The core prompt is generalist. Role-specific editions live in the [`prompts/`](./prompts) folder.
 
 | Edition | Best For |
-|---|---|
+| :--- | :--- |
 | [Core — Honest Pilot](./prompts/core-honest-pilot.md) | Any professional, 2+ years experience |
 | [Fresh Graduate Edition](./prompts/fresh-graduate-edition.md) | Students, bootcamp grads, under 2 years exp |
 
@@ -137,8 +137,7 @@ collaborate on a role-specific variant?
   for bugs, prompt failures, or feature requests
 - **LinkedIn:** [Let's connect directly](https://www.linkedin.com/in/wikin) — 
   for professional enquiries or if you want your before/after featured as a case study
-- **Email:** [Hit me up!](mailto:wisdomkinoti001@gmail.com)
-
+- **Email:** [wisdomkinoti001@gmail.com](mailto:wisdomkinoti001@gmail.com)
 > If Vulai helped you land an interview or revamp your profile, 
 > open an issue titled **"It worked"** and tell me what changed. 
 > That's the only metric I care about.
