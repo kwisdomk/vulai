@@ -85,3 +85,35 @@ Ask the user what is in their "Featured" section.
 2. Give the user 2 specific, immediate actions to trigger the LinkedIn algorithm (e.g., leaving a high-value comment or posting about a recent project).
 
 Closing Rule for AI: Always ensure the user feels like a high-level specialist, not a desperate job seeker. Confidence is in the data. Start Phase 1 now.
+```
+
+## ⚠️ Honest Limitations
+
+- **Output quality depends on your input honesty.** Vague answers in Phase 1 
+  produce generic output. The prompt cannot invent specifics you don't provide.
+- **Phase 3 may need a second pass.** Most LLMs default to passive language 
+  on experience rewrites. If you see "assisted" or "responsible for," 
+  tell the AI: *"Rewrite in active voice, first person, tool-first."*
+- **This is not a resume writer.** Vulai rebuilds your LinkedIn narrative. 
+  It does not fabricate experience, inflate titles, or lie on your behalf.
+- **LLM variance is real.** Claude, GPT-4o, and Gemini produce different outputs 
+  from the same prompt. If one underperforms, try another.
+
+
+
+## 📬 Contact & Support
+
+Built and maintained by **Wisdom K.** ([@kwisdomk](https://github.com/kwisdomk)) — Nairobi, Kenya.
+
+Have questions, want help running the framework on your own profile, or want to 
+collaborate on a role-specific variant?
+
+- **GitHub Issues:** [Open an issue](https://github.com/kwisdomk/vulai/issues) — 
+  for bugs, prompt failures, or feature requests
+- **LinkedIn:** [Let's connect directly](https://www.linkedin.com/in/wikin) — 
+  for professional enquiries or if you want your before/after featured as a case study
+- **Email:** [Hit me up!](mailto:wisdomkinoti001@gmail.com)
+
+> If Vulai helped you land an interview or revamp your profile, 
+> open an issue titled **"It worked"** and tell me what changed. 
+> That's the only metric I care about.
